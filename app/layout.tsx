@@ -19,6 +19,14 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image', title: 'ED Elektriks | Electrical Engineering & Power Solutions', description: 'Powering connections. Engineering possibilities.', images: ['/images/engineer-hero.png'] },
   robots: { index: true, follow: true },
+  icons: {
+    icon: [
+      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/icon-light-32x32.png', sizes: '32x32', type: 'image/png', media: '(prefers-color-scheme: light)' },
+      { url: '/icon-dark-32x32.png', sizes: '32x32', type: 'image/png', media: '(prefers-color-scheme: dark)' },
+    ],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
 }
 
 export const viewport: Viewport = {
