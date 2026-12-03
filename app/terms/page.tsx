@@ -1,0 +1,10 @@
+import type { Metadata } from "next"
+import { PageHero } from "@/components/site-sections"
+import { SiteHeader } from "@/components/site-header"
+import { SiteFooter } from "@/components/site-footer"
+
+export const metadata: Metadata = { title: "Terms & Conditions", description: "Terms and conditions for the ED Elektriks website. Business-specific legal terms should be reviewed and completed before launch." }
+
+export default function TermsPage() {
+  return <><SiteHeader/><main><PageHero eyebrow="TERMS & CONDITIONS" title="Website terms of use." description="A starter outline for website terms. Complete with reviewed, jurisdiction-appropriate business terms before launch." image="/images/engineer-installation.png"/><section className="section-pad"><article className="page-container legal-content"><span className="eyebrow">WEBSITE TERMS</span><p><strong>Effective date:</strong> To be confirmed.</p><p>This draft outline is provided for website structure only and is not legal advice. ED Elektriks should have the final terms reviewed for its business and jurisdiction before publishing them.</p><h2>Website information</h2><p>Information on this website is general in nature and is not a substitute for a project-specific assessment, design, quotation or agreement. Service scope and availability should be confirmed with ED Elektriks.</p><h2>Enquiries and quotations</h2><p>Submitting an enquiry does not create a contract or guarantee service availability. A quotation, when provided, should define the agreed scope, pricing, timing and other applicable terms.</p><h2>Intellectual property</h2><p>Website content, brand elements and materials should not be reproduced without permission from the relevant rights holder.</p><h2>Third-party services</h2><p>This website may link to external services. Their terms and privacy practices are governed by their respective providers.</p><h2>Updates and contact</h2><p>Terms may be updated as the website and services change. Add a verified business contact email and applicable governing-law details before publication.</p></article></section></main><SiteFooter/></>
+}
