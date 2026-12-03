@@ -65,8 +65,9 @@ export async function POST(request: Request) {
     if (!passed) {
       return NextResponse.json({ message: "Please complete the verification check." }, { status: 400 })
     }
-  } catch {
-    return NextResponse.json({ message: "Enquiry is not available right now." }, { status: 503 })
+  } catch (error) {
+    console.error("Turnstile is not configured for enquiries", error)
+    return NextResponse.json({ message: "Verification is not configured on this deployment." }, { status: 503 })
   }
 
   const host = process.env.SMTP_HOST?.trim()
@@ -77,7 +78,8 @@ export async function POST(request: Request) {
   const port = Number(process.env.SMTP_PORT ?? 587)
 
   if (!host || !user || !pass) {
-    return NextResponse.json({ message: "Enquiry is not available right now." }, { status: 503 })
+    console.error("SMTP is not configured for enquiries")
+    return NextResponse.json({ message: "Mail is not configured on this deployment." }, { status: 503 })
   }
 
   const subject = kind === "quote" ? `Quote request: ${service}` : `Website enquiry: ${service}`

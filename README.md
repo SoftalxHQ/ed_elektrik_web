@@ -49,8 +49,8 @@ Copy `.env.example` to `.env.local` for local work. On Vercel, set:
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | `0x4AAAAAAGevpXeP9EuW9e3J` |
 | `TURNSTILE_SECRET_KEY` | Cloudflare Turnstile secret (Vercel; never in git) |
 | `TURNSTILE_HOSTNAMES` | Production: `edelektrik.com,www.edelektrik.com` |
-| `SMTP_HOST` | `smtp.resend.com` |
-| `SMTP_PORT` | `587` |
+| `SMTP_HOST` | `smtp.mailgun.org` |
+| `SMTP_PORT` | `587` (STARTTLS; Mailgun also supports 465 SSL, 2525, 25) |
 | `SMTP_USER` | same as the API |
 | `SMTP_PASS` | same as the API |
 | `SMTP_FROM` | `ED Elektrik <noreply@edelektrik.com>` |
