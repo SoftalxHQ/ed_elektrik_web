@@ -5,19 +5,19 @@ import './globals.css'
 export const metadata: Metadata = {
   ...(process.env.NEXT_PUBLIC_SITE_URL ? { metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL) } : {}),
   title: {
-    default: 'ED Elektriks | Electrical Engineering & Power Solutions',
-    template: '%s | ED Elektriks',
+    default: 'ED Elektrik | Electrical Engineering & Power Solutions',
+    template: '%s | ED Elektrik',
   },
   description: 'Electrical engineering, installation, FTTH infrastructure, solar energy and power solutions for residential, commercial and industrial clients.',
-  applicationName: 'ED Elektriks',
+  applicationName: 'ED Elektrik',
   openGraph: {
     type: 'website',
-    title: 'ED Elektriks | Electrical Engineering & Power Solutions',
+    title: 'ED Elektrik | Electrical Engineering & Power Solutions',
     description: 'Powering connections. Engineering possibilities. Electrical engineering, infrastructure and power solutions.',
-    siteName: 'ED Elektriks',
+    siteName: 'ED Elektrik',
     images: [{ url: '/images/engineer-hero.png', width: 1536, height: 1024, alt: 'Electrical engineer working on an installation' }],
   },
-  twitter: { card: 'summary_large_image', title: 'ED Elektriks | Electrical Engineering & Power Solutions', description: 'Powering connections. Engineering possibilities.', images: ['/images/engineer-hero.png'] },
+  twitter: { card: 'summary_large_image', title: 'ED Elektrik | Electrical Engineering & Power Solutions', description: 'Powering connections. Engineering possibilities.', images: ['/images/engineer-hero.png'] },
   robots: { index: true, follow: true },
   icons: {
     icon: [

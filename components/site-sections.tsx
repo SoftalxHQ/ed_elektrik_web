@@ -31,7 +31,7 @@ export function FeaturedProjects({ limit = 3 }: { limit?: number }) {
 }
 
 export function CtaSection() {
-  return <section className="cta-section"><div className="cta-inner page-container"><div><span className="eyebrow eyebrow-light">START A CONVERSATION</span><h2>Have a Project in Mind?</h2><p>Let&apos;s discuss how ED Elektriks can help bring your next electrical, infrastructure or power project to life.</p></div><div className="cta-actions"><Link className="button button-primary" href="/quote">Request a quote <ArrowUpRight aria-hidden="true" /></Link><Link className="button button-outline-light" href="/contact">Contact our team <ArrowRight aria-hidden="true" /></Link></div></div><div className="cta-mark" aria-hidden="true">ED<span>.</span></div></section>
+  return <section className="cta-section"><div className="cta-inner page-container"><div><span className="eyebrow eyebrow-light">START A CONVERSATION</span><h2>Have a Project in Mind?</h2><p>Let&apos;s discuss how ED Elektrik can help bring your next electrical, infrastructure or power project to life.</p></div><div className="cta-actions"><Link className="button button-primary" href="/quote">Request a quote <ArrowUpRight aria-hidden="true" /></Link><Link className="button button-outline-light" href="/contact">Contact our team <ArrowRight aria-hidden="true" /></Link></div></div><div className="cta-mark" aria-hidden="true">ED<span>.</span></div></section>
 }
 
 export function PageHero({ eyebrow, title, description, image }: { eyebrow: string; title: string; description: string; image: string }) {

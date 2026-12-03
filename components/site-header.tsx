@@ -14,9 +14,9 @@ const links = [
 
 export function BrandMark({ inverted = false }: { inverted?: boolean }) {
   return (
-    <Link href="/" className={`brand-mark${inverted ? " brand-mark-inverted" : ""}`} aria-label="ED Elektriks home">
+    <Link href="/" className={`brand-mark${inverted ? " brand-mark-inverted" : ""}`} aria-label="ED Elektrik home">
       <span className="brand-icon"><Zap aria-hidden="true" /></span>
-      <span className="brand-copy"><strong>ED <span>ELEKTRIKS</span></strong><small>ENGINEERING · INFRASTRUCTURE · POWER</small></span>
+      <span className="brand-copy"><strong>ED <span>ELEKTRIK</span></strong><small>ENGINEERING · INFRASTRUCTURE · POWER</small></span>
     </Link>
   )
 }

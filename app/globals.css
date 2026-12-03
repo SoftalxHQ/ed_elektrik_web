@@ -280,6 +280,7 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-icon svg { width: 15px; height: 15px; }
 .contact-item > div > span { display: block; color: #7e857f; font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; margin-bottom: 4px; }
 .contact-item strong { display: block; color: #435048; font-size: 10px; font-weight: 600; line-height: 1.55; }
+.contact-item a { color: inherit; }
 .contact-availability { margin-top: 20px; padding: 16px; background: #e7eee7; border-left: 2px solid #759e80; color: #4f6254; font-size: 9px; line-height: 1.75; }
 .form-shell { background: #fbfaf6; border: 1px solid var(--line); padding: 30px; box-shadow: 0 10px 35px rgba(23,28,27,.045); }
 .integration-notice { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; margin-bottom: 23px; background: #eeece5; border-left: 2px solid var(--orange); color: #69716b; font-size: 9px; line-height: 1.65; }
@@ -300,6 +301,10 @@ h1, h2, h3, p { margin-top: 0; }
 .file-input-wrap > small { flex: 0 0 100%; }
 .form-submit-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
 .form-submit-row p { max-width: 320px; color: #707871; font-size: 8px; line-height: 1.65; margin: 0; }
+.honeypot-field { position: absolute; left: -10000px; height: 0; width: 0; overflow: hidden; }
+.form-error { margin: 16px 0 0; color: #a44323; font-size: 10px; line-height: 1.6; }
+.form-turnstile-missing, .turnstile-host { margin-top: 18px; }
+.form-turnstile-missing { color: #a44323; font-size: 10px; }
 .form-success { min-height: 380px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
 .success-mark { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 19px; border-radius: 50%; background: #e3eee5; color: #52765a; font-size: 21px; font-weight: 700; }
 .form-success h2 { margin: 12px 0; color: var(--graphite); font-size: 29px; letter-spacing: -.04em; }
